@@ -1,4 +1,4 @@
-# Rastreador de Emails - Marketing Agency Finder
+# Rastreador de Emails v0.1
 
 Programa em Python que busca emails reais de empresas (agencias de publicidade, marketing, produtoras de video, etc.) em 50+ paises.
 

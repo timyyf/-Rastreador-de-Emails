@@ -1,9 +1,11 @@
 """
-Configuracao global do Global Marketing Agency Finder AI
-Versao 2.0 - Multi-ferramenta
+Configuracao global do Rastreador de Emails
 """
 
 import os
+
+# === Versao ===
+VERSION = "0.1"
 
 # === Rede ===
 REQUEST_TIMEOUT = 20

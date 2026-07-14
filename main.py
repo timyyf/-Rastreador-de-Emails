@@ -1,12 +1,11 @@
 """
-Global Marketing Agency Finder AI v4.0
-DuckDuckGo + Google Maps + APIs Gratuitas.
-Rapido e com resultados reais.
+Rastreador de Emails
 """
 
 import sys
 import time
 
+from config import VERSION
 from languages import get_language_info, build_search_queries
 from search_engine import search_all
 from scraper import scrape
@@ -15,7 +14,7 @@ from exporter import export_all
 from history import load_searched_emails, save_emails_batch, get_history_stats, clear_history
 
 
-BANNER = r"""
+BANNER_ASCII = r"""
   ____       _                           ___              __
  / ___|  ___(_)_ __ ___   __ _ _______  / _ \ _ __   ___ / _|
 | |  _ / _ \ | '_ ` _ \ / _` |_  / _ \| | | | '_ \ / _ \ |_
@@ -26,9 +25,9 @@ BANNER = r"""
 | |  _ / _ \ '__| / __| __/ _ \ '__| '_ \ / _ \ | |_) | '__/ _ \ / __/ _ \/ __/ __|
 | |_| |  __/ |  | \__ \ ||  __/ |  | | | |  __/ |  __/| | | (_) | (_|  __/\__ \__ \
  \____|\___|_|  |_|___/\__\___|_|  |_| |_|\___| |_|   |_|  \___/ \___\___||___|___/
-
-  v4.0 - DuckDuckGo + Google Maps + APIs Gratuitas
 """
+
+BANNER = BANNER_ASCII + f"\n  v{VERSION} - Multi-engine email finder\n"
 
 CATEGORIES = [
     "todas as empresas",
